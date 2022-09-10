@@ -1,4 +1,3 @@
-# Commands
 Listed below are most of the commands added by Worldborder Shop.
 
 ## Everyone
